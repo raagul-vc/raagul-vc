@@ -1,12 +1,5 @@
 <div align="center">
   <img src="assets/profile-banner.svg" alt="RAAGUL VC — Tech Stack Circuit Hub" width="100%"/>
-  <br/><br/>
-
-  ![GitHub followers](https://img.shields.io/github/followers/raagul-vc?style=flat-square&color=38bdf8&labelColor=09131f)
-  ![Focus](https://img.shields.io/badge/Focus-Computer_Vision_%26_AgriTech_AI-34d399?style=flat-square&labelColor=09131f)
-  ![Stack](https://img.shields.io/badge/Core-PyTorch_%C2%B7_FastAPI_%C2%B7_React_TS-a78bfa?style=flat-square&labelColor=09131f)
-  [![AgriNexa](https://img.shields.io/badge/Flagship-AgriNexa-10b981?style=flat-square&labelColor=09131f)](https://github.com/raagul-vc/agrinexa)
-  [![Palm AI](https://img.shields.io/badge/Project-Palm_AI-38bdf8?style=flat-square&labelColor=09131f)](https://github.com/raagul-vc/Palm_AI)
 </div>
 
 <p align="center">
