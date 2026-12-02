@@ -10,32 +10,8 @@
 
 Building end-to-end **Computer Vision** and **AI Decision-Support Platforms** — from leakage-free dataset engineering and PyTorch model training to production FastAPI/Flask backends and interactive React/TypeScript web apps.
 
-- **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) (pollination intelligence & inflorescence counting) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI) (agronomic risk, yield forecast & UAV analytics)
-- **Focus Areas:** Object Detection · Video Tracking · Full-Stack ML Systems · Precision Agriculture
-
-<p align="center">
-  <img src="assets/circuit-divider.svg" alt="" width="100%"/>
-</p>
-
-### `// CONTRIBUTION CIRCUIT`
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raagul-vc/raagul-vc/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raagul-vc/raagul-vc/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/raagul-vc/raagul-vc/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-  </picture>
-</div>
-
-<p align="center">
-  <img src="assets/circuit-divider.svg" alt="" width="100%"/>
-</p>
-
-### `// LIVE TELEMETRY`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/raagul-vc/raagul-vc/output/circuit-stats.svg" alt="RAAGUL VC PCB Telemetry Card" width="92%"/>
-</div>
+- **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI) · [**AI Tech Radar**](https://github.com/raagul-vc/ai-tech-radar)
+- **Focus Areas:** Object Detection · Video Tracking · Full-Stack ML Systems · Automated Pipelines
 
 <p align="center">
   <img src="assets/circuit-divider.svg" alt="" width="100%"/>
@@ -47,4 +23,5 @@ Building end-to-end **Computer Vision** and **AI Decision-Support Platforms** �
 |---|---|---|
 | [**`agrinexa`**](https://github.com/raagul-vc/agrinexa) | AI-powered oil palm plantation intelligence platform — inflorescence detection, video counting, field census & agronomist review | `FastAPI` · `React TS` · `Faster R-CNN` |
 | [**`Palm_AI`**](https://github.com/raagul-vc/Palm_AI) | Multi-source oil palm agronomic risk, yield forecast & RGB/Multispectral UAV platform | `Flask` · `React` · `YOLO11` · `scikit-learn` |
+| [**`ai-tech-radar`**](https://github.com/raagul-vc/ai-tech-radar) | Automated AI intelligence pipeline collecting arXiv papers, AI news & trending GitHub repos with Gemini briefings | `Python` · `PostgreSQL` · `Gemini` · `Streamlit` |
 | [**`PORTFOLIO`**](https://github.com/raagul-vc/PORTFOLIO) | Personal developer portfolio | `Web` |
