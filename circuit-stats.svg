@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" width="800" height="260" role="img" aria-label="GitHub Circuit Telemetry for raagul-vc">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060c14"/>
+      <stop offset="100%" stop-color="#0a1625"/>
+    </linearGradient>
+    <pattern id="sgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="260" rx="14" fill="url(#sbg)"/>
+  <rect width="800" height="260" rx="14" fill="url(#sgrid)"/>
+  <rect x="1.5" y="1.5" width="797" height="257" rx="13" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
+
+  <!-- Top PCB Header Bar -->
+  <path d="M 20 46 H 780" stroke="#163044" stroke-width="1.2"/>
+  <circle cx="30" cy="26" r="5" fill="#34d399"/>
+  <text x="46" y="30" fill="#f8fafc" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    TELEMETRY // RAAGUL-VC
+  </text>
+  <text x="772" y="30" text-anchor="end" fill="#64748b" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    SYNC 2026-12-02 06:08 UTC
+  </text>
+
+  <!-- 4 Metric Modules -->
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="44" y="64" width="166" height="74" rx="10" fill="#09131f" stroke="#1e3a4c"/>
+    <text x="60" y="86" fill="#64748b" font-size="10.5" font-family="ui-monospace, monospace">REPOSITORIES</text>
+    <text x="60" y="120" fill="#38bdf8" font-size="28" font-weight="800">9</text>
+
+    <rect x="226" y="64" width="166" height="74" rx="10" fill="#09131f" stroke="#1e3a4c"/>
+    <text x="242" y="86" fill="#64748b" font-size="10.5" font-family="ui-monospace, monospace">TOTAL STARS</text>
+    <text x="242" y="120" fill="#34d399" font-size="28" font-weight="800">0</text>
+
+    <rect x="408" y="64" width="166" height="74" rx="10" fill="#09131f" stroke="#1e3a4c"/>
+    <text x="424" y="86" fill="#64748b" font-size="10.5" font-family="ui-monospace, monospace">FORKS</text>
+    <text x="424" y="120" fill="#a78bfa" font-size="28" font-weight="800">0</text>
+
+    <rect x="590" y="64" width="166" height="74" rx="10" fill="#09131f" stroke="#1e3a4c"/>
+    <text x="606" y="86" fill="#64748b" font-size="10.5" font-family="ui-monospace, monospace">CONTRIBUTIONS (1Y)</text>
+    <text x="606" y="120" fill="#fbbf24" font-size="28" font-weight="800">63</text>
+  </g>
+
+  <!-- Language Signal Distribution -->
+  <text x="44" y="172" fill="#94a3b8" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    SIGNAL SPECTRUM // TOP LANGUAGES
+  </text>
+  <rect x="44" y="184" width="703" height="10" fill="#38bdf8" rx="2"/><rect x="747" y="184" width="8" height="10" fill="#fbbf24" rx="2"/><rect x="755" y="184" width="6" height="10" fill="#a78bfa" rx="2"/>
+  <circle cx="44" cy="212" r="4.5" fill="#38bdf8"/><text x="56" y="216" fill="#cbd5e1" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Python <tspan fill="#64748b">98.8%</tspan></text><circle cx="284" cy="212" r="4.5" fill="#fbbf24"/><text x="296" y="216" fill="#cbd5e1" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JavaScript <tspan fill="#64748b">1.2%</tspan></text><circle cx="524" cy="212" r="4.5" fill="#a78bfa"/><text x="536" y="216" fill="#cbd5e1" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">CSS <tspan fill="#64748b">0.1%</tspan></text>
+</svg>
