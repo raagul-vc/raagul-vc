@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="RAAGUL VC — Tech Stack Circuit Hub">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 680" width="1280" height="680" role="img" aria-label="RAAGUL VC — Full Tech Stack Circuit Hub">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050911"/>
       <stop offset="50%" stop-color="#091322"/>
       <stop offset="100%" stop-color="#050e17"/>
     </linearGradient>
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="48%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
       <stop offset="50%" stop-color="#10b981" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#050911" stop-opacity="0"/>
     </radialGradient>
@@ -20,254 +20,335 @@
       <stop offset="100%" stop-color="#bd34fe"/>
     </linearGradient>
     <pattern id="pcbGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.65" stroke-opacity="0.42"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4"/>
       <circle cx="0" cy="0" r="0.9" fill="#334155" fill-opacity="0.45"/>
     </pattern>
     <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
     <style>
-      .t-base { fill: none; stroke: #173247; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-      .t-thin { fill: none; stroke: #112638; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
-      .sig-cyan {
-        fill: none; stroke: #38bdf8; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
-        stroke-dasharray: 24 220; animation: f1 3.2s linear infinite; filter: url(#glow);
-      }
-      .sig-em {
-        fill: none; stroke: #34d399; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
-        stroke-dasharray: 22 220; animation: f2 3.6s linear infinite; filter: url(#glow);
-      }
-      .sig-vi {
-        fill: none; stroke: #a78bfa; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round;
-        stroke-dasharray: 20 220; animation: f1 4.1s linear infinite; filter: url(#glow);
-      }
-      .sig-am {
-        fill: none; stroke: #fbbf24; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round;
-        stroke-dasharray: 20 220; animation: f2 3.9s linear infinite; filter: url(#glow);
-      }
+      .t-base { fill: none; stroke: #163044; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .t-thin { fill: none; stroke: #102436; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+      .sig-cy { fill: none; stroke: #38bdf8; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24 240; animation: f1 3.2s linear infinite; filter: url(#glow); }
+      .sig-em { fill: none; stroke: #34d399; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 22 240; animation: f2 3.6s linear infinite; filter: url(#glow); }
+      .sig-vi { fill: none; stroke: #a78bfa; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 20 240; animation: f1 4.1s linear infinite; filter: url(#glow); }
+      .sig-am { fill: none; stroke: #fbbf24; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 20 240; animation: f2 3.8s linear infinite; filter: url(#glow); }
       .led-a { animation: pulse 2.2s ease-in-out infinite; }
       .led-b { animation: pulse 2.2s ease-in-out 1.1s infinite; }
-      .lbl {
-        fill: #cbd5e1; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        font-size: 11.5px; font-weight: 700; letter-spacing: 0.6px; text-anchor: middle;
-      }
-      @keyframes f1 { from { stroke-dashoffset: 244; } to { stroke-dashoffset: 0; } }
-      @keyframes f2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 244; } }
+      .lbl { fill: #cbd5e1; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-anchor: middle; }
+      @keyframes f1 { from { stroke-dashoffset: 264; } to { stroke-dashoffset: 0; } }
+      @keyframes f2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 264; } }
       @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
     </style>
   </defs>
 
   <!-- Motherboard Canvas -->
-  <rect width="1200" height="560" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="560" rx="18" fill="url(#pcbGrid)"/>
-  <ellipse cx="600" cy="280" rx="440" ry="230" fill="url(#coreGlow)"/>
-  <rect x="1.5" y="1.5" width="1197" height="557" rx="17" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
+  <rect width="1280" height="680" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="680" rx="18" fill="url(#pcbGrid)"/>
+  <ellipse cx="640" cy="340" rx="480" ry="260" fill="url(#coreGlow)"/>
+  <rect x="1.5" y="1.5" width="1277" height="677" rx="17" fill="none" stroke="#1e3a4c" stroke-width="1.5"/>
 
-  <!-- Subtle Background Corner Traces -->
+  <!-- Decorative Corner Traces -->
   <g>
-    <path class="t-thin" d="M 28 60 H 90 L 116 86 V 130"/>
-    <path class="t-thin" d="M 28 500 H 90 L 116 474 V 430"/>
-    <path class="t-thin" d="M 1172 60 H 1110 L 1084 86 V 130"/>
-    <path class="t-thin" d="M 1172 500 H 1110 L 1084 474 V 430"/>
-    <path class="t-thin" d="M 270 36 H 385 L 415 66"/>
-    <path class="t-thin" d="M 930 36 H 815 L 785 66"/>
-    <path class="t-thin" d="M 270 524 H 385 L 415 494"/>
-    <path class="t-thin" d="M 930 524 H 815 L 785 494"/>
-    <circle cx="28" cy="60" r="3" fill="#1e3a4c"/><circle cx="1172" cy="60" r="3" fill="#1e3a4c"/>
-    <circle cx="28" cy="500" r="3" fill="#1e3a4c"/><circle cx="1172" cy="500" r="3" fill="#1e3a4c"/>
+    <path class="t-thin" d="M 24 54 H 96 L 128 86 V 125"/>
+    <path class="t-thin" d="M 24 626 H 96 L 128 594 V 555"/>
+    <path class="t-thin" d="M 1256 54 H 1184 L 1152 86 V 125"/>
+    <path class="t-thin" d="M 1256 626 H 1184 L 1152 594 V 555"/>
+    <circle cx="24" cy="54" r="3" fill="#1e3a4c"/><circle cx="1256" cy="54" r="3" fill="#1e3a4c"/>
+    <circle cx="24" cy="626" r="3" fill="#1e3a4c"/><circle cx="1256" cy="626" r="3" fill="#1e3a4c"/>
   </g>
 
-  <!-- Main Connecting PCB Traces from Nodes to Central CPU -->
+  <!-- 20 Connecting PCB Traces -->
   <g>
-    <!-- Python (Top-Left) -> CPU Top -->
-    <path class="t-base" d="M 480 112 V 156 L 512 188 V 205"/>
-    <path class="sig-cyan" d="M 480 112 V 156 L 512 188 V 205"/>
+    <!-- Top 5 -> CPU Top (y=265) -->
+    <path class="t-base" d="M 260 110 V 145 L 320 205 H 490 V 265"/>
+    <path class="sig-cy" d="M 260 110 V 145 L 320 205 H 490 V 265"/>
 
-    <!-- PyTorch (Top-Right) -> CPU Top -->
-    <path class="t-base" d="M 720 112 V 156 L 688 188 V 205"/>
-    <path class="sig-am" d="M 720 112 V 156 L 688 188 V 205"/>
+    <path class="t-base" d="M 450 110 V 150 L 565 265"/>
+    <path class="sig-am" d="M 450 110 V 150 L 565 265"/>
 
-    <!-- OpenCV (Left-Top) -> CPU Left -->
-    <path class="t-base" d="M 216 142 H 314 L 368 196 V 240 H 420"/>
-    <path class="sig-em" d="M 216 142 H 314 L 368 196 V 240 H 420"/>
+    <path class="t-base" d="M 640 110 V 265"/>
+    <path class="sig-am" d="M 640 110 V 265"/>
 
-    <!-- NumPy (Left-Mid) -> CPU Left -->
-    <path class="t-base" d="M 168 280 H 420"/>
-    <path class="sig-cyan" d="M 168 280 H 420"/>
+    <path class="t-base" d="M 830 110 V 150 L 715 265"/>
+    <path class="sig-em" d="M 830 110 V 150 L 715 265"/>
 
-    <!-- Git (Left-Bot) -> CPU Left -->
-    <path class="t-base" d="M 216 418 H 314 L 368 364 V 320 H 420"/>
-    <path class="sig-am" d="M 216 418 H 314 L 368 364 V 320 H 420"/>
+    <path class="t-base" d="M 1020 110 V 145 L 960 205 H 790 V 265"/>
+    <path class="sig-cy" d="M 1020 110 V 145 L 960 205 H 790 V 265"/>
 
-    <!-- FastAPI (Right-Top) -> CPU Right -->
-    <path class="t-base" d="M 984 142 H 886 L 832 196 V 240 H 780"/>
-    <path class="sig-em" d="M 984 142 H 886 L 832 196 V 240 H 780"/>
+    <!-- Bottom 5 -> CPU Bottom (y=415) -->
+    <path class="t-base" d="M 260 570 V 535 L 320 475 H 490 V 415"/>
+    <path class="sig-cy" d="M 260 570 V 535 L 320 475 H 490 V 415"/>
 
-    <!-- React (Right-Mid) -> CPU Right -->
-    <path class="t-base" d="M 1032 280 H 780"/>
-    <path class="sig-cyan" d="M 1032 280 H 780"/>
+    <path class="t-base" d="M 450 570 V 530 L 565 415"/>
+    <path class="sig-cy" d="M 450 570 V 530 L 565 415"/>
 
-    <!-- TypeScript (Right-Bot) -> CPU Right -->
-    <path class="t-base" d="M 984 418 H 886 L 832 364 V 320 H 780"/>
-    <path class="sig-vi" d="M 984 418 H 886 L 832 364 V 320 H 780"/>
+    <path class="t-base" d="M 640 570 V 415"/>
+    <path class="sig-em" d="M 640 570 V 415"/>
 
-    <!-- SQLite (Bot-Left) -> CPU Bottom -->
-    <path class="t-base" d="M 480 448 V 404 L 512 372 V 355"/>
-    <path class="sig-cyan" d="M 480 448 V 404 L 512 372 V 355"/>
+    <path class="t-base" d="M 830 570 V 530 L 715 415"/>
+    <path class="sig-am" d="M 830 570 V 530 L 715 415"/>
 
-    <!-- Vite (Bot-Right) -> CPU Bottom -->
-    <path class="t-base" d="M 720 448 V 404 L 688 372 V 355"/>
-    <path class="sig-vi" d="M 720 448 V 404 L 688 372 V 355"/>
+    <path class="t-base" d="M 1020 570 V 535 L 960 475 H 790 V 415"/>
+    <path class="sig-vi" d="M 1020 570 V 535 L 960 475 H 790 V 415"/>
 
-    <!-- Mid-route solder vias -->
-    <circle cx="314" cy="142" r="3.5" fill="#091322" stroke="#34d399" stroke-width="1.6"/>
-    <circle cx="290" cy="280" r="3.5" fill="#091322" stroke="#38bdf8" stroke-width="1.6"/>
-    <circle cx="314" cy="418" r="3.5" fill="#091322" stroke="#fbbf24" stroke-width="1.6"/>
-    <circle cx="886" cy="142" r="3.5" fill="#091322" stroke="#34d399" stroke-width="1.6"/>
-    <circle cx="910" cy="280" r="3.5" fill="#091322" stroke="#38bdf8" stroke-width="1.6"/>
-    <circle cx="886" cy="418" r="3.5" fill="#091322" stroke="#a78bfa" stroke-width="1.6"/>
+    <!-- Left 5 -> CPU Left (x=460) -->
+    <path class="t-base" d="M 130 175 H 325 L 435 285 H 460"/>
+    <path class="sig-cy" d="M 130 175 H 325 L 435 285 H 460"/>
+
+    <path class="t-base" d="M 284 250 L 346 312 H 460"/>
+    <path class="sig-am" d="M 284 250 L 346 312 H 460"/>
+
+    <path class="t-base" d="M 130 340 H 460"/>
+    <path class="sig-vi" d="M 130 340 H 460"/>
+
+    <path class="t-base" d="M 284 430 L 346 368 H 460"/>
+    <path class="sig-em" d="M 284 430 L 346 368 H 460"/>
+
+    <path class="t-base" d="M 130 505 H 325 L 435 395 H 460"/>
+    <path class="sig-am" d="M 130 505 H 325 L 435 395 H 460"/>
+
+    <!-- Right 5 -> CPU Right (x=820) -->
+    <path class="t-base" d="M 1150 175 H 955 L 845 285 H 820"/>
+    <path class="sig-cy" d="M 1150 175 H 955 L 845 285 H 820"/>
+
+    <path class="t-base" d="M 996 250 L 934 312 H 820"/>
+    <path class="sig-em" d="M 996 250 L 934 312 H 820"/>
+
+    <path class="t-base" d="M 1150 340 H 820"/>
+    <path class="sig-vi" d="M 1150 340 H 820"/>
+
+    <path class="t-base" d="M 996 430 L 934 368 H 820"/>
+    <path class="sig-em" d="M 996 430 L 934 368 H 820"/>
+
+    <path class="t-base" d="M 1150 505 H 955 L 845 395 H 820"/>
+    <path class="sig-vi" d="M 1150 505 H 955 L 845 395 H 820"/>
+
+    <!-- Vias -->
+    <circle cx="320" cy="205" r="3" fill="#091322" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="960" cy="205" r="3" fill="#091322" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="320" cy="475" r="3" fill="#091322" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="960" cy="475" r="3" fill="#091322" stroke="#a78bfa" stroke-width="1.5"/>
+    <circle cx="325" cy="175" r="3" fill="#091322" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="955" cy="175" r="3" fill="#091322" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="325" cy="505" r="3" fill="#091322" stroke="#fbbf24" stroke-width="1.5"/>
+    <circle cx="955" cy="505" r="3" fill="#091322" stroke="#a78bfa" stroke-width="1.5"/>
   </g>
 
   <!-- Central CPU: RAAGUL VC -->
   <g>
-    <!-- IC Pins on all 4 edges -->
-    <g stroke="#38bdf8" stroke-width="2.2" stroke-opacity="0.65">
-      <line x1="465" y1="194" x2="465" y2="205"/><line x1="512" y1="194" x2="512" y2="205"/>
-      <line x1="556" y1="194" x2="556" y2="205"/><line x1="600" y1="194" x2="600" y2="205"/>
-      <line x1="644" y1="194" x2="644" y2="205"/><line x1="688" y1="194" x2="688" y2="205"/>
-      <line x1="735" y1="194" x2="735" y2="205"/>
-
-      <line x1="465" y1="355" x2="465" y2="366"/><line x1="512" y1="355" x2="512" y2="366"/>
-      <line x1="556" y1="355" x2="556" y2="366"/><line x1="600" y1="355" x2="600" y2="366"/>
-      <line x1="644" y1="355" x2="644" y2="366"/><line x1="688" y1="355" x2="688" y2="366"/>
-      <line x1="735" y1="355" x2="735" y2="366"/>
-
-      <line x1="409" y1="240" x2="420" y2="240"/><line x1="409" y1="280" x2="420" y2="280"/>
-      <line x1="409" y1="320" x2="420" y2="320"/>
-      <line x1="780" y1="240" x2="791" y2="240"/><line x1="780" y1="280" x2="791" y2="280"/>
-      <line x1="780" y1="320" x2="791" y2="320"/>
+    <g stroke="#38bdf8" stroke-width="2" stroke-opacity="0.65">
+      <line x1="490" y1="254" x2="490" y2="265"/><line x1="565" y1="254" x2="565" y2="265"/>
+      <line x1="640" y1="254" x2="640" y2="265"/><line x1="715" y1="254" x2="715" y2="265"/>
+      <line x1="790" y1="254" x2="790" y2="265"/>
+      <line x1="490" y1="415" x2="490" y2="426"/><line x1="565" y1="415" x2="565" y2="426"/>
+      <line x1="640" y1="415" x2="640" y2="426"/><line x1="715" y1="415" x2="715" y2="426"/>
+      <line x1="790" y1="415" x2="790" y2="426"/>
+      <line x1="449" y1="285" x2="460" y2="285"/><line x1="449" y1="312" x2="460" y2="312"/>
+      <line x1="449" y1="340" x2="460" y2="340"/><line x1="449" y1="368" x2="460" y2="368"/>
+      <line x1="449" y1="395" x2="460" y2="395"/>
+      <line x1="820" y1="285" x2="831" y2="285"/><line x1="820" y1="312" x2="831" y2="312"/>
+      <line x1="820" y1="340" x2="831" y2="340"/><line x1="820" y1="368" x2="831" y2="368"/>
+      <line x1="820" y1="395" x2="831" y2="395"/>
     </g>
 
-    <rect x="420" y="205" width="360" height="150" rx="16" fill="#07101c" fill-opacity="0.96" stroke="url(#chipBorder)" stroke-width="2.2"/>
-    <rect x="429" y="214" width="342" height="132" rx="11" fill="none" stroke="#1e3a4c" stroke-width="1"/>
+    <rect x="460" y="265" width="360" height="150" rx="16" fill="#07101c" fill-opacity="0.96" stroke="url(#chipBorder)" stroke-width="2.2"/>
+    <rect x="469" y="274" width="342" height="132" rx="11" fill="none" stroke="#1e3a4c" stroke-width="1"/>
 
-    <circle cx="443" cy="228" r="3" fill="#38bdf8" class="led-a"/>
-    <circle cx="757" cy="228" r="3" fill="#34d399" class="led-b"/>
-    <circle cx="443" cy="332" r="3" fill="#34d399" class="led-b"/>
-    <circle cx="757" cy="332" r="3" fill="#a78bfa" class="led-a"/>
+    <circle cx="483" cy="288" r="3" fill="#38bdf8" class="led-a"/>
+    <circle cx="797" cy="288" r="3" fill="#34d399" class="led-b"/>
+    <circle cx="483" cy="392" r="3" fill="#34d399" class="led-b"/>
+    <circle cx="797" cy="392" r="3" fill="#a78bfa" class="led-a"/>
 
-    <text x="600" y="242" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2">
+    <text x="640" y="302" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2">
       CORE // AI &amp; FULL-STACK
     </text>
-    <text x="600" y="294" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">
+    <text x="640" y="354" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">
       RAAGUL <tspan fill="#38bdf8">VC</tspan>
     </text>
-    <text x="600" y="324" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
+    <text x="640" y="384" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
       Computer Vision · Deep Learning · Web Systems
     </text>
   </g>
 
-  <!-- 1. PYTHON (480, 74) -->
-  <g transform="translate(480, 74)">
-    <circle r="38" fill="#081320" stroke="#1e4d6b" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
-    <path d="M -1 -14 C -8 -14 -9 -10 -9 -6 H 1 V -4 H -12 C -15 -4 -16 0 -16 4 C -16 9 -14 12 -10 12 H -6 V 7 C -6 3 -3 1 1 1 H 7 C 10 1 12 -1 12 -4 V -10 C 12 -13 8 -14 -1 -14 Z" fill="#38bdf8"/>
-    <path d="M 1 14 C 8 14 9 10 9 6 H -1 V 4 H 12 C 15 4 16 0 16 -4 C 16 -9 14 -12 10 -12 H 6 V -7 C 6 -3 3 -1 -1 -1 H -7 C -10 -1 -12 1 -12 4 V 10 C -12 13 -8 14 1 14 Z" fill="#fbbf24"/>
-    <circle cx="-4" cy="-9" r="1.7" fill="#0b1828"/><circle cx="4" cy="9" r="1.7" fill="#0b1828"/>
-    <text y="-47" class="lbl">PYTHON</text>
+  <!-- ===== TOP 5 (y=76, label above) ===== -->
+  <!-- 1. PYTHON -->
+  <g transform="translate(260, 76)">
+    <circle r="34" fill="#081320" stroke="#1e4d6b" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
+    <path d="M -1 -12 C -7 -12 -8 -8 -8 -5 H 1 V -3 H -11 C -13 -3 -14 0 -14 3 C -14 8 -12 10 -9 10 H -5 V 6 C -5 3 -3 1 1 1 H 6 C 9 1 11 -1 11 -4 V -9 C 11 -11 7 -12 -1 -12 Z" fill="#38bdf8"/>
+    <path d="M 1 12 C 7 12 8 8 8 5 H -1 V 3 H 11 C 13 3 14 0 14 -3 C 14 -8 12 -10 9 -10 H 5 V -6 C 5 -3 3 -1 -1 -1 H -6 C -9 -1 -11 1 -11 4 V 9 C -11 11 -7 12 1 12 Z" fill="#fbbf24"/>
+    <circle cx="-3.5" cy="-8" r="1.5" fill="#0b1828"/><circle cx="3.5" cy="8" r="1.5" fill="#0b1828"/>
+    <text y="-43" class="lbl">PYTHON</text>
   </g>
 
-  <!-- 2. PYTORCH (720, 74) -->
-  <g transform="translate(720, 74)">
-    <circle r="38" fill="#081320" stroke="#4c2c24" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#f97316" stroke-width="1.8"/>
-    <path d="M 7 -11 A 13 13 0 1 1 -9 -7 L -5 -3 A 8 8 0 1 0 7 -5 V -11 Z" fill="#f97316"/>
-    <circle cx="5" cy="-14" r="2.6" fill="#fbbf24"/>
-    <text y="-47" class="lbl">PYTORCH</text>
+  <!-- 2. PYTORCH -->
+  <g transform="translate(450, 76)">
+    <circle r="34" fill="#081320" stroke="#4c2c24" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#f97316" stroke-width="1.8"/>
+    <path d="M 6 -10 A 11.5 11.5 0 1 1 -8 -6 L -4 -2.5 A 7 7 0 1 0 6 -4.5 V -10 Z" fill="#f97316"/>
+    <circle cx="4.5" cy="-12.5" r="2.3" fill="#fbbf24"/>
+    <text y="-43" class="lbl">PYTORCH</text>
   </g>
 
-  <!-- 3. OPENCV (176, 142) -->
-  <g transform="translate(176, 142)">
-    <circle r="38" fill="#081320" stroke="#1b4d4a" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
-    <path d="M 0 -16 A 7 7 0 1 0 5.5 -6.5 L 0 -10 Z" fill="#fb7185"/>
-    <path d="M -11 2 A 7 7 0 1 0 -5 12 L -5 6 Z" fill="#34d399"/>
-    <path d="M 11 2 A 7 7 0 1 0 5 12 L 5 6 Z" fill="#38bdf8"/>
-    <circle cx="0" cy="-10" r="3" fill="#0b1828"/><circle cx="-9" cy="6" r="3" fill="#0b1828"/><circle cx="9" cy="6" r="3" fill="#0b1828"/>
-    <text y="54" class="lbl">OPENCV</text>
+  <!-- 3. TENSORFLOW -->
+  <g transform="translate(640, 76)">
+    <circle r="34" fill="#081320" stroke="#4d321d" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#fbbf24" stroke-width="1.8"/>
+    <polygon points="0,-14 12,-7 12,-1 5,-5 5,0 10,3 10,8 5,5 5,13 0,16" fill="#f97316"/>
+    <polygon points="0,-14 -12,-7 -12,-1 -5,-5 -5,13 0,16" fill="#fbbf24"/>
+    <text y="-43" class="lbl">TENSORFLOW</text>
   </g>
 
-  <!-- 4. NUMPY (128, 280) -->
-  <g transform="translate(128, 280)">
-    <circle r="38" fill="#081320" stroke="#1e4d6b" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
-    <polygon points="0,-16 14,-8 0,0 -14,-8" fill="#38bdf8" fill-opacity="0.9"/>
-    <polygon points="-14,-6 -1,2 -1,16 -14,8" fill="#0284c7"/>
-    <polygon points="14,-6 1,2 1,16 14,8" fill="#7dd3fc" fill-opacity="0.85"/>
-    <text y="54" class="lbl">NUMPY</text>
+  <!-- 4. OPENCV -->
+  <g transform="translate(830, 76)">
+    <circle r="34" fill="#081320" stroke="#1b4d4a" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
+    <path d="M 0 -14 A 6.2 6.2 0 1 0 4.8 -5.8 L 0 -9 Z" fill="#fb7185"/>
+    <path d="M -9.5 1.8 A 6.2 6.2 0 1 0 -4.5 10.5 L -4.5 5 Z" fill="#34d399"/>
+    <path d="M 9.5 1.8 A 6.2 6.2 0 1 0 4.5 10.5 L 4.5 5 Z" fill="#38bdf8"/>
+    <circle cx="0" cy="-9" r="2.6" fill="#0b1828"/><circle cx="-7.8" cy="5.5" r="2.6" fill="#0b1828"/><circle cx="7.8" cy="5.5" r="2.6" fill="#0b1828"/>
+    <text y="-43" class="lbl">OPENCV</text>
   </g>
 
-  <!-- 5. GIT (176, 418) -->
-  <g transform="translate(176, 418)">
-    <circle r="38" fill="#081320" stroke="#4d3222" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#fbbf24" stroke-width="1.8"/>
-    <rect x="-12" y="-12" width="24" height="24" rx="5" transform="rotate(45)" fill="#f97316"/>
-    <line x1="-5" y1="-5" x2="5" y2="5" stroke="#0b1828" stroke-width="2.4"/>
-    <line x1="0" y1="-8" x2="0" y2="8" stroke="#0b1828" stroke-width="2.4"/>
-    <circle cx="0" cy="-7" r="2.6" fill="#0b1828"/><circle cx="0" cy="7" r="2.6" fill="#0b1828"/><circle cx="6" cy="5" r="2.6" fill="#0b1828"/>
-    <text y="54" class="lbl">GIT</text>
+  <!-- 5. YOLO -->
+  <g transform="translate(1020, 76)">
+    <circle r="34" fill="#081320" stroke="#1e4d6b" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
+    <rect x="-12" y="-12" width="24" height="24" rx="4" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle r="5.5" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle r="2" fill="#fbbf24"/>
+    <text y="-43" class="lbl">YOLO CV</text>
   </g>
 
-  <!-- 6. FASTAPI (1024, 142) -->
-  <g transform="translate(1024, 142)">
-    <circle r="38" fill="#081320" stroke="#154d47" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
-    <circle r="15" fill="#10b981"/>
-    <polygon points="2,-10 -7,2 0,2 -2,10 8,-2 1,-2" fill="#06121b"/>
-    <text y="54" class="lbl">FASTAPI</text>
+  <!-- ===== LEFT 5 (labels below) ===== -->
+  <!-- 6. NUMPY -->
+  <g transform="translate(96, 175)">
+    <circle r="34" fill="#081320" stroke="#1e4d6b" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
+    <polygon points="0,-14 12,-7 0,0 -12,-7" fill="#38bdf8"/>
+    <polygon points="-12,-5 -1,2 -1,14 -12,7" fill="#0284c7"/>
+    <polygon points="12,-5 1,2 1,14 12,7" fill="#7dd3fc"/>
+    <text y="48" class="lbl">NUMPY</text>
   </g>
 
-  <!-- 7. REACT (1072, 280) -->
-  <g transform="translate(1072, 280)">
-    <circle r="38" fill="#081320" stroke="#1e4d6b" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
-    <ellipse rx="16" ry="6.2" fill="none" stroke="#61dafb" stroke-width="1.8"/>
-    <ellipse rx="16" ry="6.2" transform="rotate(60)" fill="none" stroke="#61dafb" stroke-width="1.8"/>
-    <ellipse rx="16" ry="6.2" transform="rotate(120)" fill="none" stroke="#61dafb" stroke-width="1.8"/>
-    <circle r="3.2" fill="#61dafb"/>
-    <text y="54" class="lbl">REACT</text>
+  <!-- 7. JUPYTER -->
+  <g transform="translate(250, 250)">
+    <circle r="34" fill="#081320" stroke="#4c2c24" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#f97316" stroke-width="1.8"/>
+    <ellipse rx="13" ry="5" fill="none" stroke="#f97316" stroke-width="2.2"/>
+    <circle cx="-9" cy="-9" r="2.5" fill="#94a3b8"/><circle cx="9" cy="8" r="2.5" fill="#94a3b8"/><circle cx="-9" cy="9" r="2" fill="#cbd5e1"/>
+    <text y="48" class="lbl">JUPYTER</text>
   </g>
 
-  <!-- 8. TYPESCRIPT (1024, 418) -->
-  <g transform="translate(1024, 418)">
-    <circle r="38" fill="#081320" stroke="#3b2f63" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#a78bfa" stroke-width="1.8"/>
-    <rect x="-14" y="-14" width="28" height="28" rx="5" fill="#3178c6"/>
-    <text x="1" y="9" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">TS</text>
-    <text y="54" class="lbl">TYPESCRIPT</text>
+  <!-- 8. PANDAS -->
+  <g transform="translate(96, 340)">
+    <circle r="34" fill="#081320" stroke="#3b2f63" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#a78bfa" stroke-width="1.8"/>
+    <rect x="-9" y="-12" width="4" height="14" rx="1.2" fill="#e2e8f0"/><rect x="-9" y="4" width="4" height="8" rx="1.2" fill="#fbbf24"/>
+    <rect x="-2" y="-12" width="4" height="8" rx="1.2" fill="#38bdf8"/><rect x="-2" y="-2" width="4" height="14" rx="1.2" fill="#e2e8f0"/>
+    <rect x="5" y="-9" width="4" height="19" rx="1.2" fill="#a78bfa"/>
+    <text y="48" class="lbl">PANDAS</text>
   </g>
 
-  <!-- 9. SQLITE (480, 486) -->
-  <g transform="translate(480, 486)">
-    <circle r="38" fill="#081320" stroke="#1e4d6b" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
-    <ellipse cx="0" cy="-9" rx="12" ry="4.5" fill="#38bdf8"/>
-    <path d="M -12 -9 V 9 C -12 11.8 12 11.8 12 9 V -9" fill="none" stroke="#38bdf8" stroke-width="2"/>
-    <path d="M -12 -1 C -12 1.8 12 1.8 12 -1" fill="none" stroke="#7dd3fc" stroke-width="1.6"/>
-    <path d="M -12 5 C -12 7.8 12 7.8 12 5" fill="none" stroke="#7dd3fc" stroke-width="1.6"/>
-    <text y="54" class="lbl">SQLITE</text>
+  <!-- 9. PLAYWRIGHT -->
+  <g transform="translate(250, 430)">
+    <circle r="34" fill="#081320" stroke="#1b4d4a" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
+    <path d="M -12 -6 C -12 -11 -2 -11 -2 -6 V 2 C -2 7 -12 7 -12 2 Z" fill="#34d399"/>
+    <path d="M 1 -3 C 1 -8 12 -8 12 -3 V 6 C 12 11 1 11 1 6 Z" fill="#fb7185"/>
+    <circle cx="-7" cy="-3" r="1.4" fill="#0b1828"/><circle cx="6.5" cy="1" r="1.4" fill="#0b1828"/>
+    <text y="48" class="lbl">PLAYWRIGHT</text>
   </g>
 
-  <!-- 10. VITE (720, 486) -->
-  <g transform="translate(720, 486)">
-    <circle r="38" fill="#081320" stroke="#3b2f63" stroke-width="1.5"/>
-    <circle r="32" fill="#0b1828" stroke="#a78bfa" stroke-width="1.8"/>
-    <polygon points="-14,-11 0,15 14,-11 3,-8 -3,-8" fill="url(#viteGrad)"/>
-    <polygon points="3,-14 -3,-1 1,-1 -1,9 8,-5 2,-5" fill="#fbbf24"/>
-    <text y="54" class="lbl">VITE</text>
+  <!-- 10. SCIKIT-LEARN -->
+  <g transform="translate(96, 505)">
+    <circle r="34" fill="#081320" stroke="#4d381d" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#fbbf24" stroke-width="1.8"/>
+    <circle cx="-5" cy="4" r="9" fill="#f97316"/><circle cx="6" cy="-5" r="7" fill="#38bdf8"/>
+    <text y="48" class="lbl">SCIKIT-LEARN</text>
+  </g>
+
+  <!-- ===== RIGHT 5 (labels below) ===== -->
+  <!-- 11. REACT -->
+  <g transform="translate(1184, 175)">
+    <circle r="34" fill="#081320" stroke="#1e4d6b" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
+    <ellipse rx="14" ry="5.5" fill="none" stroke="#61dafb" stroke-width="1.7"/>
+    <ellipse rx="14" ry="5.5" transform="rotate(60)" fill="none" stroke="#61dafb" stroke-width="1.7"/>
+    <ellipse rx="14" ry="5.5" transform="rotate(120)" fill="none" stroke="#61dafb" stroke-width="1.7"/>
+    <circle r="2.8" fill="#61dafb"/>
+    <text y="48" class="lbl">REACT</text>
+  </g>
+
+  <!-- 12. FASTAPI -->
+  <g transform="translate(1030, 250)">
+    <circle r="34" fill="#081320" stroke="#154d47" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
+    <circle r="13" fill="#10b981"/>
+    <polygon points="2,-8.5 -6,1.5 0,1.5 -1.5,8.5 7,-1.5 1,-1.5" fill="#06121b"/>
+    <text y="48" class="lbl">FASTAPI</text>
+  </g>
+
+  <!-- 13. TYPESCRIPT -->
+  <g transform="translate(1184, 340)">
+    <circle r="34" fill="#081320" stroke="#3b2f63" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#a78bfa" stroke-width="1.8"/>
+    <rect x="-12" y="-12" width="24" height="24" rx="4.5" fill="#3178c6"/>
+    <text x="1" y="8" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="800">TS</text>
+    <text y="48" class="lbl">TYPESCRIPT</text>
+  </g>
+
+  <!-- 14. FLASK -->
+  <g transform="translate(1030, 430)">
+    <circle r="34" fill="#081320" stroke="#154d47" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
+    <path d="M -3.5 -11 H 3.5 M -1.8 -11 V -4 L -9.5 9 C -10.5 11 -9 12.5 -7 12.5 H 7 C 9 12.5 10.5 11 9.5 9 L 1.8 -4 V -11" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M -6 5 H 6" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+    <text y="48" class="lbl">FLASK</text>
+  </g>
+
+  <!-- 15. VITE -->
+  <g transform="translate(1184, 505)">
+    <circle r="34" fill="#081320" stroke="#3b2f63" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#a78bfa" stroke-width="1.8"/>
+    <polygon points="-12,-9.5 0,13 12,-9.5 2.5,-7 -2.5,-7" fill="url(#viteGrad)"/>
+    <polygon points="2.5,-12 -2.5,-1 1,-1 -1,8 7,-4 2,-4" fill="#fbbf24"/>
+    <text y="48" class="lbl">VITE</text>
+  </g>
+
+  <!-- ===== BOTTOM 5 (y=604, labels below) ===== -->
+  <!-- 16. POSTGRESQL -->
+  <g transform="translate(260, 604)">
+    <circle r="34" fill="#081320" stroke="#1e4d6b" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
+    <ellipse cx="0" cy="-8" rx="10.5" ry="4" fill="#38bdf8"/>
+    <path d="M -10.5 -8 V 8 C -10.5 10.5 10.5 10.5 10.5 8 V -8" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+    <path d="M -10.5 -1 C -10.5 1.5 10.5 1.5 10.5 -1" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
+    <path d="M -10.5 4.5 C -10.5 7 10.5 7 10.5 4.5" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
+    <text y="48" class="lbl">POSTGRESQL</text>
+  </g>
+
+  <!-- 17. SQLITE -->
+  <g transform="translate(450, 604)">
+    <circle r="34" fill="#081320" stroke="#1e4d6b" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#38bdf8" stroke-width="1.8"/>
+    <rect x="-10" y="-10" width="20" height="20" rx="4" fill="#0ea5e9" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.8"/>
+    <path d="M -6 -3 H 6 M -6 2 H 6 M -6 7 H 2" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/>
+    <text y="48" class="lbl">SQLITE</text>
+  </g>
+
+  <!-- 18. DOCKER -->
+  <g transform="translate(640, 604)">
+    <circle r="34" fill="#081320" stroke="#1b4d4a" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#34d399" stroke-width="1.8"/>
+    <rect x="-10" y="-5" width="4.5" height="4.5" fill="#38bdf8"/><rect x="-3.5" y="-5" width="4.5" height="4.5" fill="#38bdf8"/><rect x="3" y="-5" width="4.5" height="4.5" fill="#38bdf8"/>
+    <rect x="-3.5" y="-11" width="4.5" height="4.5" fill="#34d399"/><rect x="3" y="-11" width="4.5" height="4.5" fill="#34d399"/>
+    <path d="M -12.5 1 H 11.5 C 11.5 7.5 6 11 -2 11 C -9 11 -12.5 6.5 -12.5 1 Z" fill="#38bdf8"/>
+    <text y="48" class="lbl">DOCKER</text>
+  </g>
+
+  <!-- 19. GIT -->
+  <g transform="translate(830, 604)">
+    <circle r="34" fill="#081320" stroke="#4d3222" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#fbbf24" stroke-width="1.8"/>
+    <rect x="-10.5" y="-10.5" width="21" height="21" rx="4.5" transform="rotate(45)" fill="#f97316"/>
+    <line x1="-4.5" y1="-4.5" x2="4.5" y2="4.5" stroke="#0b1828" stroke-width="2.2"/>
+    <line x1="0" y1="-7" x2="0" y2="7" stroke="#0b1828" stroke-width="2.2"/>
+    <circle cx="0" cy="-6" r="2.2" fill="#0b1828"/><circle cx="0" cy="6" r="2.2" fill="#0b1828"/><circle cx="5" cy="4.5" r="2.2" fill="#0b1828"/>
+    <text y="48" class="lbl">GIT</text>
+  </g>
+
+  <!-- 20. LINUX -->
+  <g transform="translate(1020, 604)">
+    <circle r="34" fill="#081320" stroke="#3b2f63" stroke-width="1.4"/><circle r="28" fill="#0b1828" stroke="#a78bfa" stroke-width="1.8"/>
+    <rect x="-12" y="-9" width="24" height="18" rx="3.5" fill="#0f172a" stroke="#a78bfa" stroke-width="1.8"/>
+    <polyline points="-7,-3 -3,0 -7,3" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="0" y1="3" x2="7" y2="3" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+    <text y="48" class="lbl">LINUX / CLI</text>
   </g>
 </svg>
