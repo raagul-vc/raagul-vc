@@ -12,3 +12,7 @@ Building end-to-end **Computer Vision** and **AI Decision-Support Platforms** �
 
 - **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI) · [**AI Tech Radar**](https://github.com/raagul-vc/ai-tech-radar)
 - **Focus Areas:** Object Detection · Video Tracking · Full-Stack ML Systems · Automated Pipelines
+
+### `// LIVE DASHBOARDS`
+
+- [**AI Tech Radar**](https://huggingface.co/spaces/raagul-vc/ai-tech-radar) — Live AI news, daily arXiv papers, GitHub repo velocity & open-model tracker ([direct app](https://raagul-vc-ai-tech-radar.static.hf.space/))
