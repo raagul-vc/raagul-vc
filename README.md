@@ -15,4 +15,12 @@ Building end-to-end **Computer Vision** and **AI Decision-Support Platforms** �
 
 ### `// LIVE DASHBOARDS`
 
-- [**AI Tech Radar**](https://huggingface.co/spaces/raagul-vc/ai-tech-radar) — Live AI news, daily arXiv papers, GitHub repo velocity & open-model tracker ([direct app](https://raagul-vc-ai-tech-radar.static.hf.space/))
+<div align="center">
+  <a href="https://huggingface.co/spaces/raagul-vc/ai-tech-radar">
+    <img src="assets/live-radar-card.svg" alt="AI Tech Radar — Live Hugging Face Dashboard" width="100%"/>
+  </a>
+</div>
+
+<p align="center">
+  <sub>Click the card above to open the <a href="https://huggingface.co/spaces/raagul-vc/ai-tech-radar">Hugging Face Space</a> or view the <a href="https://github.com/raagul-vc/AI-tech-radar">source repository</a>.</sub>
+</p>
