@@ -11,4 +11,5 @@
 Building end-to-end **Computer Vision** and **AI Decision-Support Platforms** — from leakage-free dataset engineering and PyTorch model training to production FastAPI/Flask backends and interactive React/TypeScript web apps.
 
 - **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI) · [**AI Tech Radar**](https://github.com/raagul-vc/ai-tech-radar)
+- **Live Demo:** [**AI Tech Radar — Hugging Face Space**](https://huggingface.co/spaces/raagul-vc/ai-tech-radar)
 - **Focus Areas:** Object Detection · Video Tracking · Full-Stack ML Systems · Automated Pipelines
