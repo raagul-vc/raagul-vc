@@ -8,12 +8,25 @@
 
 ### `// SYSTEM OVERVIEW`
 
-Building end-to-end **Computer Vision** and **AI Decision-Support Platforms** — from leakage-free dataset engineering and PyTorch model training to production FastAPI/Flask backends and interactive React/TypeScript web apps.
+Building end-to-end **Computer Vision**, **Applied AI**, and **Full-Stack Web Platforms** — from leakage-free dataset engineering and PyTorch model training to production FastAPI/Flask backends and interactive React/TypeScript applications.
 
-- **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI) · [**AI Tech Radar**](https://github.com/raagul-vc/ai-tech-radar)
-- **Focus Areas:** Object Detection · Video Tracking · Full-Stack ML Systems · Automated Pipelines
+- **Portfolio:** [**raagul-vc.github.io/raagul-portfolio**](https://raagul-vc.github.io/raagul-portfolio/)
+- **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**BuildSight AI**](https://github.com/raagul-vc/civilsight-ai) · [**AI Tech Radar**](https://github.com/raagul-vc/AI-tech-radar) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI)
+- **Focus Areas:** Object Detection · Video Tracking · Quantile Forecasting · Full-Stack AI Systems
 
 ### `// LIVE DASHBOARDS`
+
+<div align="center">
+  <a href="https://raagul-vc.github.io/raagul-portfolio/">
+    <img src="assets/live-portfolio-card.svg" alt="Raagul VC — Interactive Portfolio" width="100%"/>
+  </a>
+</div>
+
+<p align="center">
+  <sub>Click above to open the <a href="https://raagul-vc.github.io/raagul-portfolio/">Live Portfolio</a> or browse the <a href="https://github.com/raagul-vc/raagul-portfolio">source repository</a>.</sub>
+</p>
+
+<br/>
 
 <div align="center">
   <a href="https://huggingface.co/spaces/raagul-vc/ai-tech-radar">
