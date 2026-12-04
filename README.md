@@ -10,7 +10,7 @@
 
 Building end-to-end **Computer Vision**, **Applied AI**, and **Full-Stack Web Platforms** — from leakage-free dataset engineering and PyTorch model training to production FastAPI/Flask backends and interactive React/TypeScript applications.
 
-- **Portfolio:** [**Visit Live Portfolio ↗**](https://raagul-vc.github.io/raagul-portfolio/)
+- **Portfolio:** [**Visit Live Portfolio ↗**](https://raagul-vc.github.io/Portfolio-Raagul/)
 - **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**BuildSight AI**](https://github.com/raagul-vc/civilsight-ai) · [**AI Tech Radar**](https://github.com/raagul-vc/AI-tech-radar) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI)
 - **Focus Areas:** Object Detection · Video Tracking · Quantile Forecasting · Full-Stack AI Systems
 
