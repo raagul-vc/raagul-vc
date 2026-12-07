@@ -12,7 +12,7 @@ Building end-to-end **Computer Vision**, **Applied AI**, and **Full-Stack Web Pl
 
 - **Portfolio:** [**Visit Live Portfolio ↗**](https://raagul-vc.github.io/Portfolio-Raagul/)
 - **Current Builds:** [**AgriNexa**](https://github.com/raagul-vc/agrinexa) · [**BuildSight AI**](https://github.com/raagul-vc/civilsight-ai) · [**AI Tech Radar**](https://github.com/raagul-vc/AI-tech-radar) · [**Palm AI**](https://github.com/raagul-vc/Palm_AI)
-- **Focus Areas:** Object Detection · Video Tracking · Quantile Forecasting · Full-Stack AI Systems
+- **Focus Areas:** Object Detection · Video Tracking · Quantile & Yield Forecasting · Federated Learning · Full-Stack AI Systems
 
 ### `// LIVE DASHBOARDS`
 
